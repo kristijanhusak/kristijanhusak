@@ -140,7 +140,7 @@
           data-testid="lang-progress"
           x="112.64"
           y="0"
-          width="76.09"
+          width="76.06"
           height="8"
           fill="#f1e05a"
         />
@@ -148,7 +148,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="188.73000000000002"
+          x="188.7"
           y="0"
           width="20.89"
           height="8"
@@ -158,9 +158,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="209.62"
+          x="209.58999999999997"
           y="0"
-          width="17.4"
+          width="17.39"
           height="8"
           fill="#3572A5"
         />
@@ -168,9 +168,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="227.02"
+          x="226.97999999999996"
           y="0"
-          width="14.56"
+          width="14.59"
           height="8"
           fill="#199f4b"
         />
@@ -178,9 +178,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="241.58"
+          x="241.56999999999996"
           y="0"
-          width="18.43"
+          width="18.42"
           height="8"
           fill="#c065db"
         />
@@ -219,7 +219,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#199f4b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vim Script 5.82%
+        Vim Script 5.84%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
